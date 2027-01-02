@@ -2,6 +2,12 @@
 
 An app for hostellers to report room and hostel problems, and for admins to get them fixed.
 
+**[Download the APK](https://github.com/riddhicodes03/fix_your_hostel/releases/latest)**
+
+## My contribution
+Built with a collaborator. I started on the Flutter front end, later worked on
+the backend too, and refactored the app to Riverpod and a feature-first structure.
+
 ## How it works
 
 1. A hosteller registers and waits for admin approval.
